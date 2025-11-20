@@ -1,0 +1,4 @@
+com\mycompany\eventboard\InvalidCommandException.class
+com\mycompany\eventboard\EventBoard.class
+com\mycompany\eventboard\Event.class
+com\mycompany\eventboard\EventBoardServer.class
